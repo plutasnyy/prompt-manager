@@ -8,6 +8,8 @@ Install dependencies using `uv`:
 
 ```bash
 uv sync
+# or for development
+uv sync --all-groups
 ```
 
 ## Running Tests

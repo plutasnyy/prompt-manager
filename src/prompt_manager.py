@@ -3,6 +3,7 @@ LLM Prompt Management System
 
 A simple system for managing and formatting prompts for LLM API calls.
 """
+
 from typing import Any
 from jinja2 import Template, StrictUndefined
 
@@ -21,6 +22,6 @@ class PromptManager:
         """Get a formatted prompt by template name."""
         if template_name not in self.templates:
             raise ValueError(f"Template '{template_name}' not found")
-        
+
         template = self.templates[template_name]
         return template.render(**variables)
